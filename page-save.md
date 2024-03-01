@@ -1,0 +1,1 @@
+1.[WonderSwan Sacred Tech](http://perfectkiosk.net/stsws.html#lcd)
